@@ -29,121 +29,128 @@
   .highlight { background: #fff3e0; border-left: 4px solid var(--accent); padding: 1rem; margin: 1.5rem 0; }
   @media (max-width: 600px) { header h1 { font-size: 2rem; } }
 .food-gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;} .food-gallery figure {margin:0;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px #0001;} .food-gallery img {width:100%;aspect-ratio:16/10;object-fit:cover;display:block;} .food-gallery figcaption {padding:.8rem;text-align:center;font-weight:600;color:var(--primary);}
+.lang-toggle{display:flex;justify-content:flex-end;gap:.4rem;margin-bottom:1rem}.lang-toggle button{font:inherit;cursor:pointer;border:1px solid white;border-radius:6px;padding:.4rem .8rem;color:white;background:transparent}.lang-toggle button[aria-pressed=true]{background:white;color:var(--primary)}
 </style>
 </head>
 <body>
-<header>
+<header><nav class="lang-toggle" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="es" aria-pressed="false">Español</button></nav>
   <h1>ValuServ</h1>
-  <p>A full 3-course dine-in experience at your neighborhood fast-food spot — higher than a tray, lower than a full restaurant.</p>
-  <a href="#join" class="cta">Join the Waitlist</a>
+  <p data-es="Una experiencia completa de tres tiempos en tu restaurante de comida rápida del vecindario: más que una bandeja, por menos que un restaurante tradicional.">A full 3-course dine-in experience at your neighborhood fast-food spot — higher than a tray, lower than a full restaurant.</p>
+  <a href="#join" class="cta" data-es="Únete a la lista de espera">Join the Waitlist</a>
 </header>
 
-<section id="food"><h2>Your Three-Course Dining Experience</h2><p style="text-align:center;margin-bottom:1.5rem">Start with a salad, choose a favorite entrée and finish with dessert. Illustrative menu ideas for the ValuServ pilot.</p><div class="food-gallery"><figure><img src="salad.jpg" alt="Fresh salad" loading="lazy"><figcaption>Fresh salad</figcaption></figure><figure><img src="burger.jpg" alt="Burger &amp; fries" loading="lazy"><figcaption>Burger &amp; fries</figcaption></figure><figure><img src="fried-chicken.jpg" alt="Fried chicken" loading="lazy"><figcaption>Fried chicken</figcaption></figure><figure><img src="hot-dog.jpg" alt="Hot dog &amp; fries" loading="lazy"><figcaption>Hot dog &amp; fries</figcaption></figure><figure><img src="Decadent%20Chocolate%20Cake%20with%20Berries%20and%20Mint.png" alt="Chocolate cake" loading="lazy"><figcaption>Chocolate cake</figcaption></figure><figure><img src="Strawberry%20Cheesecake%20with%20Mint%20Garnish.png" alt="Strawberry cheesecake" loading="lazy"><figcaption>Strawberry cheesecake</figcaption></figure></div></section>
+<section id="food"><h2 data-es="Tu experiencia gastronómica de tres tiempos">Your Three-Course Dining Experience</h2><p style="text-align:center;margin-bottom:1.5rem" data-es="Empieza con una ensalada, elige tu plato principal favorito y termina con un postre. Ideas de menú ilustrativas para el programa piloto de ValuServ.">Start with a salad, choose a favorite entrée and finish with dessert. Illustrative menu ideas for the ValuServ pilot.</p><div class="food-gallery"><figure><img src="salad.jpg" alt="Fresh salad" loading="lazy"><figcaption data-es="Ensalada fresca">Fresh salad</figcaption></figure><figure><img src="burger.jpg" alt="Burger &amp; fries" loading="lazy"><figcaption data-es="Hamburguesa con papas fritas">Burger &amp; fries</figcaption></figure><figure><img src="fried-chicken.jpg" alt="Fried chicken" loading="lazy"><figcaption data-es="Pollo frito">Fried chicken</figcaption></figure><figure><img src="hot-dog.jpg" alt="Hot dog &amp; fries" loading="lazy"><figcaption data-es="Perro caliente con papas fritas">Hot dog &amp; fries</figcaption></figure><figure><img src="Decadent%20Chocolate%20Cake%20with%20Berries%20and%20Mint.png" alt="Chocolate cake" loading="lazy"><figcaption data-es="Pastel de chocolate">Chocolate cake</figcaption></figure><figure><img src="Strawberry%20Cheesecake%20with%20Mint%20Garnish.png" alt="Strawberry cheesecake" loading="lazy"><figcaption data-es="Pastel de queso con fresas">Strawberry cheesecake</figcaption></figure></div></section>
 <section id="how">
-  <h2>How It Works</h2>
+  <h2 data-es="Cómo funciona">How It Works</h2>
   <div class="grid">
     <div class="card">
-      <h3>1. Reserve or Walk In</h3>
-      <p>Book a timed ValuServ slot via the app or join a membership for priority seating on designated days and times.</p>
+      <h3 data-es="1. Reserva o llega sin cita">1. Reserve or Walk In</h3>
+      <p data-es="Reserva un horario de ValuServ en la aplicación o adquiere una membresía para tener prioridad en días y horarios designados.">Book a timed ValuServ slot via the app or join a membership for priority seating on designated days and times.</p>
     </div>
     <div class="card">
-      <h3>2. Order a 3-Course Meal</h3>
-      <p>Salad or starter, a classic entrée, and dessert — prepared and served to your table. Built from familiar menu items with elevated presentation.</p>
+      <h3 data-es="2. Pide una comida de tres tiempos">2. Order a 3-Course Meal</h3>
+      <p data-es="Ensalada o entrada, plato principal clásico y postre, preparados y servidos en tu mesa. Platillos conocidos con una presentación mejorada.">Salad or starter, a classic entrée, and dessert — prepared and served to your table. Built from familiar menu items with elevated presentation.</p>
     </div>
     <div class="card">
-      <h3>3. Enjoy Nearby</h3>
-      <p>Skip the gas, traffic, and long drives. Perfect for seniors, small-town residents, and anyone who wants a sit-down meal close to home.</p>
+      <h3 data-es="3. Disfruta cerca de casa">3. Enjoy Nearby</h3>
+      <p data-es="Evita el gasto de gasolina, el tráfico y los viajes largos. Ideal para adultos mayores, residentes de pueblos pequeños y quienes desean comer cerca de casa.">Skip the gas, traffic, and long drives. Perfect for seniors, small-town residents, and anyone who wants a sit-down meal close to home.</p>
     </div>
   </div>
 </section>
 
 <section style="background: white;">
-  <h2>Why It Makes Sense</h2>
+  <h2 data-es="Por qué tiene sentido">Why It Makes Sense</h2>
   <div class="grid">
     <div class="card">
-      <h3>For Diners</h3>
-      <p>Fixed-income friendly pricing. Convenient location. Real table service without restaurant prices. Special occasions and group bookings available.</p>
+      <h3 data-es="Para los comensales">For Diners</h3>
+      <p data-es="Precios accesibles para personas con ingresos fijos. Ubicación conveniente. Servicio a la mesa sin precios de restaurante tradicional. Ocasiones especiales y reservas grupales disponibles.">Fixed-income friendly pricing. Convenient location. Real table service without restaurant prices. Special occasions and group bookings available.</p>
     </div>
     <div class="card">
-      <h3>For Franchisees</h3>
-      <p>Higher average checks during slower periods. Better utilization of existing dining rooms. New customer segment without major remodels.</p>
+      <h3 data-es="Para los franquiciatarios">For Franchisees</h3>
+      <p data-es="Mayor consumo promedio durante las horas de menor actividad. Mejor aprovechamiento de los comedores existentes. Nuevos clientes sin grandes remodelaciones.">Higher average checks during slower periods. Better utilization of existing dining rooms. New customer segment without major remodels.</p>
     </div>
     <div class="card">
-      <h3>For Chains</h3>
-      <p>Incremental volume for underperforming locations (especially Subway, select Wendy’s and KFC stores). Controlled pilot before wider rollout.</p>
+      <h3 data-es="Para las cadenas">For Chains</h3>
+      <p data-es="Mayor volumen de ventas en locales de bajo rendimiento (especialmente Subway y algunos Wendy’s y KFC). Programa piloto controlado antes de una expansión.">Incremental volume for underperforming locations (especially Subway, select Wendy’s and KFC stores). Controlled pilot before wider rollout.</p>
     </div>
   </div>
   <div class="highlight">
-    <strong>Target price band:</strong> $14–18 for a 3-course ValuServ meal vs. ~$10 QSR combo or $20–25+ casual dining entrée + drink (before tip/tax).
+    <strong data-es="Rango de precios objetivo:">Target price band:</strong> $14–18 for a 3-course ValuServ meal vs. ~$10 QSR combo or $20–25+ casual dining entrée + drink (before tip/tax).
   </div>
 </section>
 
 <section>
-  <h2>Pilot Structure</h2>
+  <h2 data-es="Estructura del programa piloto">Pilot Structure</h2>
   <div class="grid">
     <div class="card">
-      <h3>Subway</h3>
-      <p>Best fit for low-volume stores. Offer “Subway Table Service” evenings 2–3 nights/week. Limited 3-course (salad + footlong + cookie/brownie). Focus on franchisees seeking volume lift.</p>
+      <h3 data-es="Subway">Subway</h3>
+      <p data-es="Ideal para locales de bajo volumen. Ofrecer servicio a la mesa de Subway 2–3 noches por semana. Menú limitado de tres tiempos (ensalada, sándwich de 12 pulgadas y galleta o brownie). Enfocado en franquiciatarios que buscan aumentar las ventas.">Best fit for low-volume stores. Offer “Subway Table Service” evenings 2–3 nights/week. Limited 3-course (salad + footlong + cookie/brownie). Focus on franchisees seeking volume lift.</p>
     </div>
     <div class="card">
-      <h3>Wendy’s</h3>
-      <p>Leverage existing seating. ValuServ nights with burger/chicken entrée + side salad + Frosty or dessert. Aligns with quality-focused turnaround efforts.</p>
+      <h3 data-es="Wendy’s">Wendy’s</h3>
+      <p data-es="Aprovechar los asientos existentes. Noches ValuServ con hamburguesa o pollo, ensalada y Frosty o postre. Compatible con iniciativas de mejora de calidad.">Leverage existing seating. ValuServ nights with burger/chicken entrée + side salad + Frosty or dessert. Aligns with quality-focused turnaround efforts.</p>
     </div>
     <div class="card">
-      <h3>KFC</h3>
-      <p>Chicken-centric 3-course (coleslaw or salad, original recipe pieces or sandwich, biscuit/dessert). Test in stores already experimenting with service models.</p>
+      <h3 data-es="KFC">KFC</h3>
+      <p data-es="Menú de tres tiempos centrado en pollo (ensalada de col o ensalada, piezas de receta original o sándwich, panecillo o postre). Probar en locales que ya experimentan con modelos de servicio.">Chicken-centric 3-course (coleslaw or salad, original recipe pieces or sandwich, biscuit/dessert). Test in stores already experimenting with service models.</p>
     </div>
   </div>
 </section>
 
 <section id="mvp" style="background: white;">
-  <h2>MVP Feature Set</h2>
+  <h2 data-es="Funciones de la versión inicial">MVP Feature Set</h2>
   <div class="grid">
     <div class="card">
-      <h3>Consumer App</h3>
+      <h3 data-es="Aplicación para consumidores">Consumer App</h3>
       <ul>
-        <li>Location discovery & participation map</li>
-        <li>Membership signup & benefits</li>
-        <li>Timed slot reservations</li>
-        <li>Digital 3-course menu & ordering</li>
-        <li>Special occasions / group booking</li>
-        <li>Loyalty points & history</li>
+        <li data-es="Búsqueda de locales y mapa de participantes">Location discovery & participation map</li>
+        <li data-es="Registro y beneficios de membresía">Membership signup & benefits</li>
+        <li data-es="Reservas por horario">Timed slot reservations</li>
+        <li data-es="Menú digital de tres tiempos y pedidos">Digital 3-course menu & ordering</li>
+        <li data-es="Ocasiones especiales y reservas grupales">Special occasions / group booking</li>
+        <li data-es="Puntos de lealtad e historial">Loyalty points & history</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Franchisee Dashboard</h3>
+      <h3 data-es="Panel de franquiciatarios">Franchisee Dashboard</h3>
       <ul>
-        <li>Window scheduling & capacity control</li>
-        <li>Demand forecasting for ValuServ periods</li>
-        <li>Simple check-size & labor analytics</li>
-        <li>Menu builder for 3-course offerings</li>
-        <li>Staffing alerts</li>
+        <li data-es="Programación de horarios y control de capacidad">Window scheduling & capacity control</li>
+        <li data-es="Pronóstico de demanda durante horarios ValuServ">Demand forecasting for ValuServ periods</li>
+        <li data-es="Análisis básico del consumo promedio y personal">Simple check-size & labor analytics</li>
+        <li data-es="Creación de menús de tres tiempos">Menu builder for 3-course offerings</li>
+        <li data-es="Alertas de personal">Staffing alerts</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Core Platform</h3>
+      <h3 data-es="Plataforma central">Core Platform</h3>
       <ul>
-        <li>Payments (Stripe) & membership billing</li>
-        <li>Geo-fencing & local notifications</li>
-        <li>QR table codes for ordering</li>
-        <li>Basic CRM for repeat guests</li>
-        <li>Reporting for pilot partners</li>
+        <li data-es="Pagos (Stripe) y facturación de membresías">Payments (Stripe) & membership billing</li>
+        <li data-es="Geolocalización y notificaciones locales">Geo-fencing & local notifications</li>
+        <li data-es="Códigos QR de mesa para pedidos">QR table codes for ordering</li>
+        <li data-es="Gestión básica de clientes recurrentes">Basic CRM for repeat guests</li>
+        <li data-es="Informes para socios del programa piloto">Reporting for pilot partners</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section id="join">
-  <h2>Join the Pilot</h2>
-  <p style="text-align: center; max-width: 600px; margin: 0 auto 1.5rem;">Franchisees and early members — get notified when ValuServ launches in your area.</p>
+  <h2 data-es="Únete al programa piloto">Join the Pilot</h2>
+  <p style="text-align: center; max-width: 600px; margin: 0 auto 1.5rem;" data-es="Franquiciatarios y primeros miembros: reciban una notificación cuando ValuServ llegue a su zona.">Franchisees and early members — get notified when ValuServ launches in your area.</p>
   <div style="text-align: center;">
-    <a href="mailto:hello@valuserv.app" class="cta">Request Early Access</a>
+    <a href="mailto:hello@valuserv.app" class="cta" data-es="Solicita acceso anticipado">Request Early Access</a>
   </div>
 </section>
 
 <footer>
-  <p>ValuServ.app — Value Service at Neighborhood Fast Food</p>
-  <p style="opacity: 0.8; margin-top: 0.5rem; font-size: 0.9rem;">Concept landing page for discussion and pilot planning.</p>
+  <p data-es="ValuServ.app — Servicio de calidad en restaurantes de comida rápida del vecindario">ValuServ.app — Value Service at Neighborhood Fast Food</p>
+  <p style="opacity: 0.8; margin-top: 0.5rem; font-size: 0.9rem;" data-es="Página conceptual para discusión y planificación del programa piloto.">Concept landing page for discussion and pilot planning.</p>
 </footer>
-</body>
+<script>
+const translated=[...document.querySelectorAll('[data-es]')];translated.forEach(el=>el.dataset.en=el.textContent);
+const price=document.querySelector('.highlight');const tail=price.lastChild;const enPrice=tail.textContent;
+const enTitle=document.title;
+function setLanguage(lang){lang=lang==='es'?'es':'en';document.documentElement.lang=lang;translated.forEach(el=>el.textContent=el.dataset[lang]);tail.textContent=lang==='es'?' $14–18 por una comida ValuServ de tres tiempos frente a un combo de comida rápida de ~$10 o un plato principal con bebida de $20–25+ en un restaurante informal (antes de propina e impuestos).':enPrice;document.title=lang==='es'?'ValuServ — Experiencia gastronómica en tu restaurante de comida rápida':enTitle;document.querySelectorAll('.food-gallery figure').forEach(f=>f.querySelector('img').alt=f.querySelector('figcaption').textContent);document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));try{localStorage.setItem('valuserv-language',lang)}catch(e){}}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));let saved='en';try{saved=localStorage.getItem('valuserv-language')||'en'}catch(e){}setLanguage(saved);
+</script></body>
 </html>
