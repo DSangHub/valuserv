@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ValuServ — Full Dine-In Experience at Your Neighborhood Fast Food</title>
+<style>
+  :root {
+    --primary: #1a3a5c;
+    --accent: #e85d04;
+    --light: #f8f9fa;
+    --dark: #212529;
+    --gray: #6c757d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--dark); line-height: 1.6; background: var(--light); }
+  header { background: linear-gradient(135deg, var(--primary), #2c5282); color: white; padding: 2rem 1.5rem; text-align: center; }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.25rem; opacity: 0.95; max-width: 700px; margin: 0 auto; }
+  .cta { display: inline-block; background: var(--accent); color: white; padding: 0.75rem 1.75rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 1.5rem; }
+  .cta:hover { background: #d35400; }
+  section { padding: 3rem 1.5rem; max-width: 1100px; margin: 0 auto; }
+  h2 { font-size: 2rem; color: var(--primary); margin-bottom: 1.5rem; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .card { background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  .card h3 { color: var(--accent); margin-bottom: 0.5rem; }
+  .price { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+  footer { background: var(--primary); color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+  .highlight { background: #fff3e0; border-left: 4px solid var(--accent); padding: 1rem; margin: 1.5rem 0; }
+  @media (max-width: 600px) { header h1 { font-size: 2rem; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>ValuServ</h1>
+  <p>A full 3-course dine-in experience at your neighborhood fast-food spot — higher than a tray, lower than a full restaurant.</p>
+  <a href="#join" class="cta">Join the Waitlist</a>
+</header>
+
+<section id="how">
+  <h2>How It Works</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Reserve or Walk In</h3>
+      <p>Book a timed ValuServ slot via the app or join a membership for priority seating on designated days and times.</p>
+    </div>
+    <div class="card">
+      <h3>2. Order a 3-Course Meal</h3>
+      <p>Salad or starter, a classic entrée, and dessert — prepared and served to your table. Built from familiar menu items with elevated presentation.</p>
+    </div>
+    <div class="card">
+      <h3>3. Enjoy Nearby</h3>
+      <p>Skip the gas, traffic, and long drives. Perfect for seniors, small-town residents, and anyone who wants a sit-down meal close to home.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: white;">
+  <h2>Why It Makes Sense</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>For Diners</h3>
+      <p>Fixed-income friendly pricing. Convenient location. Real table service without restaurant prices. Special occasions and group bookings available.</p>
+    </div>
+    <div class="card">
+      <h3>For Franchisees</h3>
+      <p>Higher average checks during slower periods. Better utilization of existing dining rooms. New customer segment without major remodels.</p>
+    </div>
+    <div class="card">
+      <h3>For Chains</h3>
+      <p>Incremental volume for underperforming locations (especially Subway, select Wendy’s and KFC stores). Controlled pilot before wider rollout.</p>
+    </div>
+  </div>
+  <div class="highlight">
+    <strong>Target price band:</strong> $14–18 for a 3-course ValuServ meal vs. ~$10 QSR combo or $20–25+ casual dining entrée + drink (before tip/tax).
+  </div>
+</section>
+
+<section>
+  <h2>Pilot Structure</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Subway</h3>
+      <p>Best fit for low-volume stores. Offer “Subway Table Service” evenings 2–3 nights/week. Limited 3-course (salad + footlong + cookie/brownie). Focus on franchisees seeking volume lift.</p>
+    </div>
+    <div class="card">
+      <h3>Wendy’s</h3>
+      <p>Leverage existing seating. ValuServ nights with burger/chicken entrée + side salad + Frosty or dessert. Aligns with quality-focused turnaround efforts.</p>
+    </div>
+    <div class="card">
+      <h3>KFC</h3>
+      <p>Chicken-centric 3-course (coleslaw or salad, original recipe pieces or sandwich, biscuit/dessert). Test in stores already experimenting with service models.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mvp" style="background: white;">
+  <h2>MVP Feature Set</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Consumer App</h3>
+      <ul>
+        <li>Location discovery & participation map</li>
+        <li>Membership signup & benefits</li>
+        <li>Timed slot reservations</li>
+        <li>Digital 3-course menu & ordering</li>
+        <li>Special occasions / group booking</li>
+        <li>Loyalty points & history</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Franchisee Dashboard</h3>
+      <ul>
+        <li>Window scheduling & capacity control</li>
+        <li>Demand forecasting for ValuServ periods</li>
+        <li>Simple check-size & labor analytics</li>
+        <li>Menu builder for 3-course offerings</li>
+        <li>Staffing alerts</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Core Platform</h3>
+      <ul>
+        <li>Payments (Stripe) & membership billing</li>
+        <li>Geo-fencing & local notifications</li>
+        <li>QR table codes for ordering</li>
+        <li>Basic CRM for repeat guests</li>
+        <li>Reporting for pilot partners</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <h2>Join the Pilot</h2>
+  <p style="text-align: center; max-width: 600px; margin: 0 auto 1.5rem;">Franchisees and early members — get notified when ValuServ launches in your area.</p>
+  <div style="text-align: center;">
+    <a href="mailto:hello@valuserv.app" class="cta">Request Early Access</a>
+  </div>
+</section>
+
+<footer>
+  <p>ValuServ.app — Value Service at Neighborhood Fast Food</p>
+  <p style="opacity: 0.8; margin-top: 0.5rem; font-size: 0.9rem;">Concept landing page for discussion and pilot planning.</p>
+</footer>
+</body>
+</html>
