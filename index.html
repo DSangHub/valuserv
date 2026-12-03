@@ -28,6 +28,7 @@
   footer { background: var(--primary); color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
   .highlight { background: #fff3e0; border-left: 4px solid var(--accent); padding: 1rem; margin: 1.5rem 0; }
   @media (max-width: 600px) { header h1 { font-size: 2rem; } }
+.food-gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;} .food-gallery figure {margin:0;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px #0001;} .food-gallery img {width:100%;aspect-ratio:16/10;object-fit:cover;display:block;} .food-gallery figcaption {padding:.8rem;text-align:center;font-weight:600;color:var(--primary);}
 </style>
 </head>
 <body>
@@ -37,6 +38,7 @@
   <a href="#join" class="cta">Join the Waitlist</a>
 </header>
 
+<section id="food"><h2>Your Three-Course Dining Experience</h2><p style="text-align:center;margin-bottom:1.5rem">Start with a salad, choose a favorite entrée and finish with dessert. Illustrative menu ideas for the ValuServ pilot.</p><div class="food-gallery"><figure><img src="salad.jpg" alt="Fresh salad" loading="lazy"><figcaption>Fresh salad</figcaption></figure><figure><img src="burger.jpg" alt="Burger &amp; fries" loading="lazy"><figcaption>Burger &amp; fries</figcaption></figure><figure><img src="fried-chicken.jpg" alt="Fried chicken" loading="lazy"><figcaption>Fried chicken</figcaption></figure><figure><img src="hot-dog.jpg" alt="Hot dog &amp; fries" loading="lazy"><figcaption>Hot dog &amp; fries</figcaption></figure><figure><img src="Decadent%20Chocolate%20Cake%20with%20Berries%20and%20Mint.png" alt="Chocolate cake" loading="lazy"><figcaption>Chocolate cake</figcaption></figure><figure><img src="Strawberry%20Cheesecake%20with%20Mint%20Garnish.png" alt="Strawberry cheesecake" loading="lazy"><figcaption>Strawberry cheesecake</figcaption></figure></div></section>
 <section id="how">
   <h2>How It Works</h2>
   <div class="grid">
